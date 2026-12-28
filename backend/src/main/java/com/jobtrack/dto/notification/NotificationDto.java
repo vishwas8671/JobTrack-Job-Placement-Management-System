@@ -1,0 +1,24 @@
+package com.jobtrack.dto.notification;
+
+import com.jobtrack.entity.enums.NotificationType;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class NotificationDto {
+    private Long id;
+    private NotificationType type;
+    private String title;
+    private String message;
+    private boolean read;
+    private String relatedEntityType;
+    private Long relatedEntityId;
+    private LocalDateTime createdAt;
+}

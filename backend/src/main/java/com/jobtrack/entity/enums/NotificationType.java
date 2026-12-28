@@ -1,0 +1,12 @@
+package com.jobtrack.entity.enums;
+
+public enum NotificationType {
+    APPLICATION_SUBMITTED,
+    APPLICATION_STATUS_CHANGED,
+    INTERVIEW_SCHEDULED,
+    INTERVIEW_UPDATED,
+    INTERVIEW_REMINDER,
+    ACCOUNT_STATUS_CHANGED,
+    JOB_REPORTED,
+    SYSTEM
+}
